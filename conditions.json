@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T23:00:01Z",
+  "updated": "2026-12-01T00:00:01Z",
   "lake_level": 657.2,
   "full_pool": 660.0,
   "below_full_pool": 2.8,
   "water_temp_f": 61,
-  "dam_release_cfs": 830,
+  "dam_release_cfs": 838,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-11-29T00:00:01Z",
-      "level": 657.2
-    },
     {
       "t": "2026-11-29T01:00:01Z",
       "level": 657.2
@@ -211,24 +207,28 @@
     {
       "t": "2026-11-30T23:00:01Z",
       "level": 657.2
+    },
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "level": 657.2
     }
   ],
   "errors": [],
-  "weather_updated": "2026-11-30T23:00:01Z",
-  "air_temp_f": 44,
-  "feels_like_f": 39,
-  "humidity": 76,
+  "weather_updated": "2026-12-01T00:00:01Z",
+  "air_temp_f": 41,
+  "feels_like_f": 36,
+  "humidity": 84,
   "wind_speed_mph": 5,
-  "wind_gusts_mph": 9,
+  "wind_gusts_mph": 12,
   "wind_dir": "SSE",
-  "wind_deg": 147,
-  "weather_code": 0,
+  "wind_deg": 155,
+  "weather_code": 3,
   "forecast": [
     {
       "date": "2026-11-30",
       "high_f": 51,
       "low_f": 30,
-      "wind_max_mph": 7,
+      "wind_max_mph": 6,
       "precip_in": 0.0,
       "precip_chance": 0,
       "weather_code": 3
@@ -237,7 +237,7 @@
       "date": "2026-12-01",
       "high_f": 58,
       "low_f": 36,
-      "wind_max_mph": 10,
+      "wind_max_mph": 11,
       "precip_in": 0.0,
       "precip_chance": 0,
       "weather_code": 3
@@ -246,17 +246,17 @@
       "date": "2026-12-02",
       "high_f": 68,
       "low_f": 36,
-      "wind_max_mph": 12,
+      "wind_max_mph": 11,
       "precip_in": 0.0,
       "precip_chance": 0,
       "weather_code": 3
     },
     {
       "date": "2026-12-03",
-      "high_f": 68,
-      "low_f": 50,
-      "wind_max_mph": 10,
-      "precip_in": 0.555,
+      "high_f": 60,
+      "low_f": 51,
+      "wind_max_mph": 11,
+      "precip_in": 0.902,
       "precip_chance": 79,
       "weather_code": 81
     }
