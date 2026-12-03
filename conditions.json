@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T14:00:01Z",
+  "updated": "2026-12-03T15:00:00Z",
   "lake_level": 657.1,
   "full_pool": 660.0,
   "below_full_pool": 2.9,
   "water_temp_f": 61,
-  "dam_release_cfs": 871,
+  "dam_release_cfs": 863,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -16,14 +16,10 @@
     },
     {
       "release_cfs": 1000.0,
-      "lake_level": 657.1
+      "lake_level": 657.0
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-01T15:00:01Z",
-      "level": 657.2
-    },
     {
       "t": "2026-12-01T16:00:01Z",
       "level": 657.2
@@ -211,26 +207,30 @@
     {
       "t": "2026-12-03T14:00:01Z",
       "level": 657.1
+    },
+    {
+      "t": "2026-12-03T15:00:00Z",
+      "level": 657.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-03T14:00:01Z",
-  "air_temp_f": 51,
-  "feels_like_f": 48,
-  "humidity": 83,
-  "wind_speed_mph": 6,
-  "wind_gusts_mph": 16,
+  "weather_updated": "2026-12-03T15:00:00Z",
+  "air_temp_f": 56,
+  "feels_like_f": 52,
+  "humidity": 72,
+  "wind_speed_mph": 8,
+  "wind_gusts_mph": 18,
   "wind_dir": "SSE",
-  "wind_deg": 152,
-  "weather_code": 0,
+  "wind_deg": 164,
+  "weather_code": 1,
   "forecast": [
     {
       "date": "2026-12-03",
-      "high_f": 67,
+      "high_f": 68,
       "low_f": 49,
-      "wind_max_mph": 14,
-      "precip_in": 0.7,
-      "precip_chance": 84,
+      "wind_max_mph": 13,
+      "precip_in": 0.65,
+      "precip_chance": 85,
       "weather_code": 65
     },
     {
@@ -239,7 +239,7 @@
       "low_f": 51,
       "wind_max_mph": 11,
       "precip_in": 0.0,
-      "precip_chance": 33,
+      "precip_chance": 35,
       "weather_code": 3
     },
     {
@@ -248,7 +248,7 @@
       "low_f": 50,
       "wind_max_mph": 8,
       "precip_in": 0.421,
-      "precip_chance": 67,
+      "precip_chance": 74,
       "weather_code": 81
     },
     {
@@ -257,7 +257,7 @@
       "low_f": 49,
       "wind_max_mph": 12,
       "precip_in": 1.756,
-      "precip_chance": 98,
+      "precip_chance": 100,
       "weather_code": 82
     }
   ]
