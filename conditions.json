@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:00:01Z",
+  "updated": "2026-12-03T06:00:01Z",
   "lake_level": 657.1,
   "full_pool": 660.0,
   "below_full_pool": 2.9,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-01T06:00:01Z",
-      "level": 657.2
-    },
     {
       "t": "2026-12-01T07:00:01Z",
       "level": 657.2
@@ -211,54 +207,58 @@
     {
       "t": "2026-12-03T05:00:01Z",
       "level": 657.1
+    },
+    {
+      "t": "2026-12-03T06:00:01Z",
+      "level": 657.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-03T05:00:01Z",
-  "air_temp_f": 54,
-  "feels_like_f": 52,
-  "humidity": 82,
+  "weather_updated": "2026-12-03T06:00:01Z",
+  "air_temp_f": 53,
+  "feels_like_f": 51,
+  "humidity": 86,
   "wind_speed_mph": 5,
-  "wind_gusts_mph": 13,
-  "wind_dir": "ESE",
-  "wind_deg": 110,
+  "wind_gusts_mph": 10,
+  "wind_dir": "E",
+  "wind_deg": 90,
   "weather_code": 3,
   "forecast": [
     {
-      "date": "2026-12-02",
-      "high_f": 70,
-      "low_f": 35,
-      "wind_max_mph": 9,
-      "precip_in": 0.0,
-      "precip_chance": 0,
-      "weather_code": 3
-    },
-    {
       "date": "2026-12-03",
-      "high_f": 68,
+      "high_f": 65,
       "low_f": 48,
-      "wind_max_mph": 11,
-      "precip_in": 0.61,
-      "precip_chance": 69,
+      "wind_max_mph": 13,
+      "precip_in": 0.547,
+      "precip_chance": 74,
       "weather_code": 63
     },
     {
       "date": "2026-12-04",
       "high_f": 61,
-      "low_f": 51,
+      "low_f": 50,
       "wind_max_mph": 12,
       "precip_in": 0.043,
-      "precip_chance": 55,
+      "precip_chance": 44,
       "weather_code": 55
     },
     {
       "date": "2026-12-05",
-      "high_f": 67,
+      "high_f": 66,
       "low_f": 50,
       "wind_max_mph": 6,
-      "precip_in": 0.177,
+      "precip_in": 0.386,
       "precip_chance": 78,
       "weather_code": 81
+    },
+    {
+      "date": "2026-12-06",
+      "high_f": 56,
+      "low_f": 48,
+      "wind_max_mph": 11,
+      "precip_in": 1.614,
+      "precip_chance": 97,
+      "weather_code": 82
     }
   ]
 }
