@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T06:00:01Z",
+  "updated": "2026-12-09T07:00:01Z",
   "lake_level": 657.5,
   "full_pool": 660.0,
   "below_full_pool": 2.5,
   "water_temp_f": 60,
-  "dam_release_cfs": 970,
+  "dam_release_cfs": 962,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-07T07:00:00Z",
-      "level": 657.1
-    },
     {
       "t": "2026-12-07T08:00:01Z",
       "level": 657.1
@@ -211,17 +207,21 @@
     {
       "t": "2026-12-09T06:00:01Z",
       "level": 657.5
+    },
+    {
+      "t": "2026-12-09T07:00:01Z",
+      "level": 657.5
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-09T06:00:01Z",
-  "air_temp_f": 33,
-  "feels_like_f": 27,
-  "humidity": 77,
-  "wind_speed_mph": 3,
-  "wind_gusts_mph": 5,
+  "weather_updated": "2026-12-09T07:00:01Z",
+  "air_temp_f": 32,
+  "feels_like_f": 26,
+  "humidity": 81,
+  "wind_speed_mph": 4,
+  "wind_gusts_mph": 7,
   "wind_dir": "S",
-  "wind_deg": 191,
+  "wind_deg": 187,
   "weather_code": 0,
   "forecast": [
     {
