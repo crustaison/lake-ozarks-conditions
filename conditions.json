@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T07:00:01Z",
+  "updated": "2026-12-25T18:00:00Z",
   "lake_level": 658.1,
   "full_pool": 660.0,
   "below_full_pool": 1.9,
   "water_temp_f": 53,
-  "dam_release_cfs": 920,
+  "dam_release_cfs": 863,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-08T07:00:01Z",
-      "level": 657.4
-    },
     {
       "t": "2026-12-08T08:00:01Z",
       "level": 657.4
@@ -211,17 +207,21 @@
     {
       "t": "2026-12-25T07:00:01Z",
       "level": 658.1
+    },
+    {
+      "t": "2026-12-25T18:00:00Z",
+      "level": 658.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-25T07:00:01Z",
-  "air_temp_f": 23,
-  "feels_like_f": 14,
-  "humidity": 57,
-  "wind_speed_mph": 7,
-  "wind_gusts_mph": 15,
-  "wind_dir": "WSW",
-  "wind_deg": 243,
+  "weather_updated": "2026-12-25T18:00:00Z",
+  "air_temp_f": 48,
+  "feels_like_f": 38,
+  "humidity": 24,
+  "wind_speed_mph": 12,
+  "wind_gusts_mph": 27,
+  "wind_dir": "SW",
+  "wind_deg": 234,
   "weather_code": 0,
   "forecast": [
     {
@@ -236,29 +236,29 @@
     {
       "date": "2026-12-26",
       "high_f": 57,
-      "low_f": 32,
-      "wind_max_mph": 14,
-      "precip_in": 0.122,
-      "precip_chance": 12,
-      "weather_code": 80
+      "low_f": 33,
+      "wind_max_mph": 9,
+      "precip_in": 0.0,
+      "precip_chance": 30,
+      "weather_code": 3
     },
     {
       "date": "2026-12-27",
       "high_f": 47,
       "low_f": 35,
-      "wind_max_mph": 11,
-      "precip_in": 0.0,
-      "precip_chance": 9,
+      "wind_max_mph": 10,
+      "precip_in": 0.002,
+      "precip_chance": 36,
       "weather_code": 3
     },
     {
       "date": "2026-12-28",
-      "high_f": 45,
+      "high_f": 47,
       "low_f": 34,
-      "wind_max_mph": 9,
-      "precip_in": 0.0,
-      "precip_chance": 15,
-      "weather_code": 3
+      "wind_max_mph": 10,
+      "precip_in": 0.055,
+      "precip_chance": 13,
+      "weather_code": 53
     }
   ]
 }
