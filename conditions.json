@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T05:00:01Z",
+  "updated": "2026-12-25T06:00:01Z",
   "lake_level": 658.1,
   "full_pool": 660.0,
   "below_full_pool": 1.9,
   "water_temp_f": 53,
-  "dam_release_cfs": 854,
+  "dam_release_cfs": 920,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-08T05:00:01Z",
-      "level": 657.4
-    },
     {
       "t": "2026-12-08T06:00:00Z",
       "level": 657.4
@@ -211,33 +207,28 @@
     {
       "t": "2026-12-25T05:00:01Z",
       "level": 658.1
+    },
+    {
+      "t": "2026-12-25T06:00:01Z",
+      "level": 658.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-25T05:00:01Z",
-  "air_temp_f": 23,
-  "feels_like_f": 14,
-  "humidity": 57,
-  "wind_speed_mph": 7,
+  "weather_updated": "2026-12-25T06:00:01Z",
+  "air_temp_f": 25,
+  "feels_like_f": 16,
+  "humidity": 69,
+  "wind_speed_mph": 8,
   "wind_gusts_mph": 15,
   "wind_dir": "WSW",
-  "wind_deg": 257,
+  "wind_deg": 252,
   "weather_code": 0,
   "forecast": [
-    {
-      "date": "2026-12-24",
-      "high_f": 35,
-      "low_f": 23,
-      "wind_max_mph": 17,
-      "precip_in": 0.0,
-      "precip_chance": 0,
-      "weather_code": 3
-    },
     {
       "date": "2026-12-25",
       "high_f": 55,
       "low_f": 20,
-      "wind_max_mph": 13,
+      "wind_max_mph": 12,
       "precip_in": 0.0,
       "precip_chance": 0,
       "weather_code": 3
@@ -247,17 +238,26 @@
       "high_f": 57,
       "low_f": 32,
       "wind_max_mph": 14,
-      "precip_in": 0.01,
+      "precip_in": 0.122,
       "precip_chance": 12,
-      "weather_code": 51
+      "weather_code": 80
     },
     {
       "date": "2026-12-27",
-      "high_f": 48,
-      "low_f": 29,
-      "wind_max_mph": 12,
+      "high_f": 47,
+      "low_f": 35,
+      "wind_max_mph": 11,
       "precip_in": 0.0,
       "precip_chance": 9,
+      "weather_code": 3
+    },
+    {
+      "date": "2026-12-28",
+      "high_f": 45,
+      "low_f": 34,
+      "wind_max_mph": 9,
+      "precip_in": 0.0,
+      "precip_chance": 15,
       "weather_code": 3
     }
   ]
