@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:00:01Z",
+  "updated": "2026-12-26T04:00:01Z",
   "lake_level": 658.1,
   "full_pool": 660.0,
   "below_full_pool": 1.9,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-08T17:00:01Z",
-      "level": 657.5
-    },
     {
       "t": "2026-12-08T18:00:01Z",
       "level": 657.5
@@ -211,18 +207,22 @@
     {
       "t": "2026-12-26T03:00:01Z",
       "level": 658.1
+    },
+    {
+      "t": "2026-12-26T04:00:01Z",
+      "level": 658.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-26T03:00:01Z",
+  "weather_updated": "2026-12-26T04:00:01Z",
   "air_temp_f": 40,
-  "feels_like_f": 33,
+  "feels_like_f": 32,
   "humidity": 39,
-  "wind_speed_mph": 4,
-  "wind_gusts_mph": 17,
-  "wind_dir": "SSE",
-  "wind_deg": 153,
-  "weather_code": 0,
+  "wind_speed_mph": 6,
+  "wind_gusts_mph": 12,
+  "wind_dir": "E",
+  "wind_deg": 93,
+  "weather_code": 3,
   "forecast": [
     {
       "date": "2026-12-25",
