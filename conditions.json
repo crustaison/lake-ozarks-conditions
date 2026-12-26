@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T14:00:02Z",
+  "updated": "2026-12-26T15:00:01Z",
   "lake_level": 658.1,
   "full_pool": 660.0,
   "below_full_pool": 1.9,
   "water_temp_f": 53,
-  "dam_release_cfs": 953,
+  "dam_release_cfs": 945,
   "ameren_forecast": [
     {
       "release_cfs": 1000.0,
@@ -20,10 +20,6 @@
     }
   ],
   "level_history": [
-    {
-      "t": "2026-12-09T04:00:01Z",
-      "level": 657.5
-    },
     {
       "t": "2026-12-09T05:00:00Z",
       "level": 657.5
@@ -211,32 +207,36 @@
     {
       "t": "2026-12-26T14:00:02Z",
       "level": 658.1
+    },
+    {
+      "t": "2026-12-26T15:00:01Z",
+      "level": 658.1
     }
   ],
   "errors": [],
-  "weather_updated": "2026-12-26T14:00:02Z",
-  "air_temp_f": 34,
-  "feels_like_f": 26,
-  "humidity": 64,
-  "wind_speed_mph": 6,
-  "wind_gusts_mph": 13,
-  "wind_dir": "SE",
-  "wind_deg": 146,
+  "weather_updated": "2026-12-26T15:00:01Z",
+  "air_temp_f": 41,
+  "feels_like_f": 33,
+  "humidity": 52,
+  "wind_speed_mph": 7,
+  "wind_gusts_mph": 21,
+  "wind_dir": "SSE",
+  "wind_deg": 162,
   "weather_code": 3,
   "forecast": [
     {
       "date": "2026-12-26",
-      "high_f": 58,
+      "high_f": 59,
       "low_f": 33,
-      "wind_max_mph": 9,
-      "precip_in": 0.002,
-      "precip_chance": 3,
-      "weather_code": 51
+      "wind_max_mph": 10,
+      "precip_in": 0.0,
+      "precip_chance": 5,
+      "weather_code": 3
     },
     {
       "date": "2026-12-27",
       "high_f": 51,
-      "low_f": 34,
+      "low_f": 31,
       "wind_max_mph": 9,
       "precip_in": 0.0,
       "precip_chance": 2,
@@ -245,10 +245,10 @@
     {
       "date": "2026-12-28",
       "high_f": 46,
-      "low_f": 34,
+      "low_f": 26,
       "wind_max_mph": 8,
       "precip_in": 0.004,
-      "precip_chance": 6,
+      "precip_chance": 5,
       "weather_code": 51
     },
     {
@@ -257,7 +257,7 @@
       "low_f": 32,
       "wind_max_mph": 4,
       "precip_in": 0.0,
-      "precip_chance": 6,
+      "precip_chance": 13,
       "weather_code": 45
     }
   ]
